@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/profile-artwork.png" alt="abstract orbital artwork with a halftone sphere and architectural collage" width="720">
+<img src="profile-artwork.png" alt="abstract orbital artwork with a halftone sphere and architectural collage" width="720">
 
 # riddhima agarwal
 
 `computer science @ bits pilani`
 
-[resume](riddhima-agarwal-resume.pdf) &nbsp;·&nbsp; [linkedin](YOUR_LINKEDIN_URL) &nbsp;·&nbsp; [email](mailto:YOUR_EMAIL)
+[resume](riddhima-agarwal-resume.pdf) &nbsp;·&nbsp; [linkedin](www.linkedin.com/in/riddhimaxa) &nbsp;·&nbsp; [email](f20231096@hyderabad.bits-pilani.ac.in)
 
 </div>
 
