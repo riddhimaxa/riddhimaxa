@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/desk-illustration.png" alt="illustrated desk with a laptop, books and a plant" width="620">
+<img src="desk-illustration.png" alt="illustrated desk with a laptop, books and a plant" width="620">
 
 # riddhima agarwal
 
 `computer science` · `bits pilani` · `software engineering`
 
-[resume](assets/riddhima-agarwal-resume.pdf) · [linkedin](YOUR_LINKEDIN_URL) · [email](mailto:YOUR_EMAIL)
+[resume](riddhima-agarwal-resume.pdf) · [linkedin](YOUR_LINKEDIN_URL) · [email](mailto:YOUR_EMAIL)
 
 </div>
 
