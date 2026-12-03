@@ -1,59 +1,80 @@
-&#x20;\<table> \<tr> \<td width="38%" valign="middle" align="center"> \<img src="[https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png](https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png)" alt="abstract orbital artwork" width="100%"> \</td> \<td width="62%" valign="middle">
+&#x20;\<table>
+\<tr>
+\<td width="56%" valign="middle">
 
 # riddhima agarwal
 
-`computer science` · `bits pilani` · `india`
+`computer science @ bits pilani`
 
-studying how software works, from the systems underneath to the interfaces people use.
+`software engineering · systems · c++`
 
-currently working with c++ and exploring systems engineering at cadence.
+i like understanding how things work under the hood — from the logic inside a program to the systems that make it run.
 
-[resume](https://github.com/riddhimaxa/riddhimaxa/blob/main/riddhima-agarwal-resume.pdf) · [linkedin](https://www.linkedin.com/in/riddhimaxa) · [email](mailto\:f20231096@hyderabad.bits-pilani.ac.in)
+currently working on software engineering problems at cadence.
 
-\</td> \</tr> \</table>
+\<br>
 
----
+\<a href="riddhima-agarwal-resume.pdf">resume ↗\</a>  · 
+\<a href="[https://www.linkedin.com/in/riddhimaxa](https://www.linkedin.com/in/riddhimaxa)">linkedin ↗\</a>  · 
+\<a href="mailto\:f20231096\@hyderabad.bits-pilani.ac.in">email ↗\</a>
 
-### `01` / a little context
-
-i'm a computer science undergraduate at bits pilani. i tend to enjoy the parts of engineering that involve looking under the hood: following execution paths, understanding existing code, and figuring out why something behaves the way it does.
-
-my interests have moved between systems, c++, databases, machine learning and frontend development. a bit of a mix, but all connected by an interest in how things are put together.
-
-### `02` / toolkit
-
-| area            | tools & technologies                                   |
-| :-------------- | :----------------------------------------------------- |
-| **languages**   | `c` · `c++` · `java` · `python` · `sql` · `javascript` |
-| **systems**     | `linux` · `operating systems` · `data structures`      |
-| **development** | `git` · `perforce` · `html` · `css` · `tailwind`       |
-| **databases**   | `mysql` · `postgresql` · `oracle pl/sql`               |
-| **other**       | `figma` · `scikit-learn` · `pandas` · `numpy`          |
+\</td> \<td width="44%" align="center" valign="middle"> \<img src="[https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png](https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png)" width="100%" alt="abstract editorial collage artwork"> \</td> \</tr> \</table>
 
 ---
 
-### `03` / experience
+\<table>
+\<tr>
+\<td width="48%" valign="top">
+
+### / about
+
+computer science undergraduate at bits pilani, interested in the engineering behind the things we use.
+
+i've worked across systems programming, software development, databases and machine learning. i particularly enjoy understanding existing codebases, tracing execution and working through problems that aren't immediately obvious.
+
+\</td>
+\<td width="52%" valign="top">
+
+### / toolkit
+
+\<table>
+\<tr>
+\<td width="50%" valign="middle">⌘ \*\*languages\*\*\<br>\<sub>c · c++ · java · python · sql\</sub>\</td>
+\<td width="50%" valign="middle">▤ \*\*systems\*\*\<br>\<sub>linux · os · data structures\</sub>\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="middle">⌘ \*\*development\*\*\<br>\<sub>git · perforce · html · css\</sub>\</td>
+\<td width="50%" valign="middle">✳ \*\*interests\*\*\<br>\<sub>ml · databases · ui/ux\</sub>\</td>
+\</tr>
+\</table>
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+### / experience
 
 **cadence design systems**
-`software engineering intern` · bengaluru · `jul 2026 — present`
+`software engineering intern`  ·  `bengaluru`  ·  `jul 2026 — present`
 
 - contributing c++ code to the reimplementation of an existing eda feature, targeting significantly faster execution.
-- porting logic from the previous implementation, completing missing functionality, fixing defects and optimizing code on linux with perforce.
+- porting existing logic, completing missing functionality, fixing defects and optimizing code on linux using perforce.
 - tracing execution paths and validating functional equivalence between implementations.
 - evaluating an internal llm-based engineering agent on development workflows.
 
-**multigraphics group**
-`ui/ux + frontend intern` · `may 2025 — jul 2025`
+\<br>
 
-- led the responsive redesign of a 20+ page corporate website across four business verticals using figma and tailwind css.
+**multigraphics group**
+`ui/ux + frontend intern`  ·  `may 2025 — jul 2025`
+
+- led the responsive redesign of a 20+ page corporate website using figma and tailwind css.
 - improved page load speed by 30% and reduced bounce rate by approximately 20%.
-- built reusable ui components and refactored html/css for performance and cross-device usability.
-- presented the redesign framework to leadership.
+- developed reusable ui components and refactored html/css for performance and cross-device usability.
 
 ---
 
-### `04` / currently exploring
+### / currently exploring
 
-`systems programming` · `software performance` · `developer tools` · `machine learning`
-
-\<sub>still learning, still figuring things out. one problem at a time.\</sub>
+`systems programming`  ·  `software performance`  ·  `developer tools`  ·  `machine learning`
