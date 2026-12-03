@@ -1,73 +1,89 @@
-&#x20;\<table>
-\<tr>
-\<td width="56%" valign="middle">
+ <table>
+<tr>
+<td width="40%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png" width="100%" alt="abstract editorial collage artwork">
+</td>
+<td width="60%" valign="middle">
 
 # riddhima agarwal
 
 `computer science @ bits pilani`
 
-`software engineering · systems · c++`
+`software engineering` · `systems` · `c++`
 
 i like understanding how things work under the hood — from the logic inside a program to the systems that make it run.
 
 currently working on software engineering problems at cadence.
 
-\<br>
+<br>
 
-\<a href="riddhima-agarwal-resume.pdf">resume ↗\</a>  · 
-\<a href="[https://www.linkedin.com/in/riddhimaxa](https://www.linkedin.com/in/riddhimaxa)">linkedin ↗\</a>  · 
-\<a href="mailto\:f20231096\@hyderabad.bits-pilani.ac.in">email ↗\</a>
+<a href="riddhima-agarwal-resume.pdf">resume ↗</a> &nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/riddhimaxa">linkedin ↗</a> &nbsp; · &nbsp;
+<a href="mailto:f20231096@hyderabad.bits-pilani.ac.in">email ↗</a>
 
-\</td> \<td width="44%" align="center" valign="middle"> \<img src="[https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png](https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png)" width="100%" alt="abstract editorial collage artwork"> \</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<table>
-\<tr>
-\<td width="48%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### / about
+### <code>01</code> / about
 
 computer science undergraduate at bits pilani, interested in the engineering behind the things we use.
 
 i've worked across systems programming, software development, databases and machine learning. i particularly enjoy understanding existing codebases, tracing execution and working through problems that aren't immediately obvious.
 
-\</td>
-\<td width="52%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### / toolkit
+### <code>02</code> / toolkit
 
-\<table>
-\<tr>
-\<td width="50%" valign="middle">⌘ \*\*languages\*\*\<br>\<sub>c · c++ · java · python · sql\</sub>\</td>
-\<td width="50%" valign="middle">▤ \*\*systems\*\*\<br>\<sub>linux · os · data structures\</sub>\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="middle">⌘ \*\*development\*\*\<br>\<sub>git · perforce · html · css\</sub>\</td>
-\<td width="50%" valign="middle">✳ \*\*interests\*\*\<br>\<sub>ml · databases · ui/ux\</sub>\</td>
-\</tr>
-\</table>
+**languages**
 
-\</td>
-\</tr>
-\</table>
+`c` · `c++` · `java` · `python` · `sql` · `javascript`
+
+**systems**
+
+`linux` · `operating systems` · `data structures`
+
+**development**
+
+`git` · `perforce` · `html` · `css` · `tailwind`
+
+**databases**
+
+`mysql` · `postgresql` · `oracle pl/sql`
+
+**other**
+
+`figma` · `scikit-learn` · `pandas` · `numpy`
+
+</td>
+</tr>
+</table>
 
 ---
 
-### / experience
+### <code>03</code> / experience
 
 **cadence design systems**
-`software engineering intern`  ·  `bengaluru`  ·  `jul 2026 — present`
+
+`software engineering intern` · `bengaluru` · `jul 2026 — present`
 
 - contributing c++ code to the reimplementation of an existing eda feature, targeting significantly faster execution.
 - porting existing logic, completing missing functionality, fixing defects and optimizing code on linux using perforce.
 - tracing execution paths and validating functional equivalence between implementations.
 - evaluating an internal llm-based engineering agent on development workflows.
 
-\<br>
+<br>
 
 **multigraphics group**
-`ui/ux + frontend intern`  ·  `may 2025 — jul 2025`
+
+`ui/ux + frontend intern` · `may 2025 — jul 2025`
 
 - led the responsive redesign of a 20+ page corporate website using figma and tailwind css.
 - improved page load speed by 30% and reduced bounce rate by approximately 20%.
@@ -75,6 +91,8 @@ i've worked across systems programming, software development, databases and mach
 
 ---
 
-### / currently exploring
+### <code>04</code> / currently exploring
 
-`systems programming`  ·  `software performance`  ·  `developer tools`  ·  `machine learning`
+`systems programming` · `software performance` · `developer tools` · `machine learning`
+
+<sub>figuring things out, one layer at a time.</sub>
