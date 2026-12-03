@@ -6,7 +6,7 @@
 
 `computer science` · `bits pilani` · `software engineering`
 
-[resume](assets/riddhima-agarwal-resume.pdf) · [linkedin](www.linkedin.com/in/riddhimaxa) · [email](f20231096@hyderabad.bits-pilani.ac.in)
+[resume](assets/riddhima-agarwal-resume.pdf) · [linkedin](YOUR_LINKEDIN_URL) · [email](mailto:YOUR_EMAIL)
 
 </div>
 
