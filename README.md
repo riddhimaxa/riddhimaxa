@@ -1,10 +1,7 @@
 <table>
   <tr>
-    <td width="48%" valign="middle">
-      <img src="./profile-artwork.png" alt="editorial collage artwork" width="100%">
-    </td>
-    <td width="52%" valign="middle">
-      <h1>riddhima agarwal</h1>
+    <td width="52%" valign="top">
+      <h1>hi, i'm riddhima.</h1>
       <p><code>computer science @ bits pilani</code></p>
       <p>interested in software engineering, systems, and understanding how things work under the hood.</p>
       <p>
@@ -14,6 +11,9 @@
         &nbsp; · &nbsp;
         <a href="mailto:f20231096@hyderabad.bits-pilani.ac.in">email ↗</a>
       </p>
+    </td>
+    <td width="48%" valign="top">
+      <img src="./profile-artwork.png" alt="editorial collage artwork" width="100%">
     </td>
   </tr>
 </table>
