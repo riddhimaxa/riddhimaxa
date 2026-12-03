@@ -1,77 +1,39 @@
- <table>
-<tr>
-<td width="40%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png" width="100%" alt="abstract editorial collage artwork">
-</td>
-<td width="60%" valign="middle">
-
-# riddhima agarwal
-
-`computer science @ bits pilani`
-
-`software engineering` · `systems` · `c++`
-
-i like understanding how things work under the hood — from the logic inside a program to the systems that make it run.
-
-currently working on software engineering problems at cadence.
-
-<br>
-
-<a href="riddhima-agarwal-resume.pdf">resume ↗</a> &nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/riddhimaxa">linkedin ↗</a> &nbsp; · &nbsp;
-<a href="mailto:f20231096@hyderabad.bits-pilani.ac.in">email ↗</a>
-
-</td>
-</tr>
-</table>
+&#x20;\<table>   \<tr>     \<td width="42%" align="center" valign="middle">       \<img src="[https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png](https://raw.githubusercontent.com/riddhimaxa/riddhimaxa/main/profile-artwork.png)" alt="abstract editorial collage artwork" width="100%">     \</td>     \<td width="58%" valign="middle">       \<h1>riddhima agarwal\</h1>       \<p>\<code>computer science @ bits pilani\</code>\</p>       \<p>\<code>software engineering\</code> · \<code>systems\</code> · \<code>c++\</code>\</p>       \<p>i like getting into existing code, following how things move through a system, and figuring out what needs to change.\</p>       \<p>         \<a href="riddhima-agarwal-resume.pdf">resume ↗\</a> &nbsp;·&nbsp;         \<a href="[https://www.linkedin.com/in/riddhimaxa](https://www.linkedin.com/in/riddhimaxa)">linkedin ↗\</a> &nbsp;·&nbsp;         \<a href="mailto\:f20231096\@hyderabad.bits-pilani.ac.in">email ↗\</a>       \</p>     \</td>   \</tr> \</table>
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>01 / about\</h3>       computer science undergraduate at bits pilani. i've worked across systems programming, software development, databases and machine learning.
 
-### <code>01</code> / about
-
-computer science undergraduate at bits pilani, interested in the engineering behind the things we use.
-
-i've worked across systems programming, software development, databases and machine learning. i particularly enjoy understanding existing codebases, tracing execution and working through problems that aren't immediately obvious.
-
+```
+  i particularly enjoy understanding existing codebases, tracing execution and working through problems that aren't immediately obvious.
 </td>
 <td width="50%" valign="top">
+  <h3>02 / toolkit</h3>
+  **languages**
 
-### <code>02</code> / toolkit
+  <code>c</code> <code>c++</code> <code>java</code> <code>python</code> <code>sql</code> <code>javascript</code>
 
-**languages**
+  **systems**
 
-`c` · `c++` · `java` · `python` · `sql` · `javascript`
+  <code>linux</code> <code>operating systems</code> <code>data structures</code>
 
-**systems**
+  **development**
 
-`linux` · `operating systems` · `data structures`
+  <code>git</code> <code>perforce</code> <code>html</code> <code>css</code> <code>tailwind</code>
 
-**development**
+  **databases & other**
 
-`git` · `perforce` · `html` · `css` · `tailwind`
-
-**databases**
-
-`mysql` · `postgresql` · `oracle pl/sql`
-
-**other**
-
-`figma` · `scikit-learn` · `pandas` · `numpy`
-
+  <code>mysql</code> <code>postgresql</code> <code>oracle pl/sql</code> <code>figma</code> <code>scikit-learn</code>
 </td>
-</tr>
-</table>
+```
+
+&#x20; \</tr> \</table>
 
 ---
 
-### <code>03</code> / experience
+### 03 / experience
 
 **cadence design systems**
-
 `software engineering intern` · `bengaluru` · `jul 2026 — present`
 
 - contributing c++ code to the reimplementation of an existing eda feature, targeting significantly faster execution.
@@ -79,10 +41,7 @@ i've worked across systems programming, software development, databases and mach
 - tracing execution paths and validating functional equivalence between implementations.
 - evaluating an internal llm-based engineering agent on development workflows.
 
-<br>
-
 **multigraphics group**
-
 `ui/ux + frontend intern` · `may 2025 — jul 2025`
 
 - led the responsive redesign of a 20+ page corporate website using figma and tailwind css.
@@ -91,8 +50,8 @@ i've worked across systems programming, software development, databases and mach
 
 ---
 
-### <code>04</code> / currently exploring
+### 04 / currently exploring
 
-`systems programming` · `software performance` · `developer tools` · `machine learning`
+`systems programming`  ·  `software performance`  ·  `developer tools`  ·  `machine learning`
 
-<sub>figuring things out, one layer at a time.</sub>
+\<sub>figuring things out, one layer at a time.\</sub>
