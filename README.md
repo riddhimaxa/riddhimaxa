@@ -5,7 +5,7 @@
     </td>
     <td width="52%" valign="middle">
       <h1>riddhima agarwal</h1>
-      <p><code>computer science undergraduate · bits pilani</code></p>
+      <p><code>computer science @ bits pilani</code></p>
       <p>interested in software engineering, systems, and understanding how things work under the hood.</p>
       <p>
         <a href="./riddhima-agarwal-resume.pdf">resume ↗</a>
@@ -24,9 +24,9 @@
   <img src="https://img.shields.io/badge/%2F-about-cda2e8?style=flat-square&labelColor=211a29" alt="about">
 </p>
 
-i'm a computer science undergraduate at bits pilani. i enjoy working through unfamiliar codebases, understanding how different parts of a system fit together, and solving problems that take a little digging.
+i'm a computer science undergraduate at bits pilani. i enjoy working through unfamiliar codebases, understanding how different parts of a system fit together and solving problems that take a little digging.
 
-my experience spans software engineering, systems programming, frontend development, databases, and machine learning.
+my experience spans software engineering, systems programming, frontend development, databases and machine learning.
 
 ---
 
@@ -59,7 +59,6 @@ my experience spans software engineering, systems programming, frontend developm
 - contributing c++ code to the reimplementation of an existing eda feature, targeting significantly faster execution.
 - porting existing logic, completing missing functionality, fixing defects and optimizing code on linux using perforce.
 - tracing execution paths and validating functional equivalence between implementations.
-- evaluating an internal llm-based engineering agent on development workflows.
 
 **multigraphics group**
 
@@ -72,5 +71,5 @@ my experience spans software engineering, systems programming, frontend developm
 ---
 
 <p align="center">
-  <em>✳ interested in the details that make software work well.</em>
+  <em>~ equally interested in the big picture and the little details ~</em>
 </p>
